@@ -38,4 +38,4 @@ function notificationOperation(date){
     })
 }
 
-notificationOperation("2026-11-29")
+notificationOperation("1-1-2027")
