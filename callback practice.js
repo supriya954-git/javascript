@@ -7,7 +7,7 @@ const rl = readline.createInterface({
 
 // Callback functions
 function onSuccess() {
-    console.log("Operation completed successfully!");
+    console.log("Number is prime!");
 }
 
 function onError() {
